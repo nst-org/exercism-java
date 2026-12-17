@@ -21,7 +21,6 @@ public class DiamondPrinterTest {
             .containsExactly("A");
     }
 
-    @Disabled("Remove to run test")
     @Test
     @DisplayName("Degenerate case with no row containing 3 distinct groups of spaces")
     public void testTwoByTwoDiamond() {
