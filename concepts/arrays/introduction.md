@@ -55,7 +55,7 @@ Java also provides a helpful utility class [`java.util.Arrays`](https://docs.ora
 
 Java also supports [multi-dimensional arrays](https://www.programiz.com/java-programming/multidimensional-array) like `int[][] arr = new int[3][4];` which can be very useful.
 
-The fact that an array is also a _collection_ means that, besides accessing values by index, you can iterate over _all_ its values using a `for-each` loop:
+An array is not a collection, but its elements can be visited with a `for-each` loop:
 
 ```java
 char[] vowels = { 'a', 'e', 'i', 'o', 'u' };
