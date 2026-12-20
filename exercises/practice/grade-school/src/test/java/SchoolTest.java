@@ -5,6 +5,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+// Only the first test is switched on. The other 18 have @Disabled so you can
+// work on one test at a time. Make the first test pass, then delete the
+// @Disabled line above the next test and run the tests again (./gradlew test).
 public class SchoolTest {
     private School school;
 
