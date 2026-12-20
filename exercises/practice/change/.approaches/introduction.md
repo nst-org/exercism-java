@@ -101,7 +101,7 @@ class ChangeCalculator {
 
 For a detailed look at the code and logic, see the full explanation in the [Dynamic Programming - Top Down][approach-dynamic-programming-top-down].
 
-## Approach: Dyanmic Programming - Bottom up
+## Approach: Dynamic Programming - Bottom up
 
 ```java
 import java.util.ArrayDeque;
