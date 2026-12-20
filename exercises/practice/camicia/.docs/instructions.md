@@ -22,7 +22,7 @@ Your program will receive the initial configuration of two players' decks and mu
 - If a player runs out of cards and is unable to play a card (either while paying a penalty or when it is their turn), the other player collects the central pile.
 - The moment when a player collects cards from the central pile is called a **trick**.
 - If a player has all the cards in their possession after a trick, the game **ends**.
-- The game **enters a loop** as soon as the decks are identical to what they were earlier during the game, **not** counting number cards!
+- The game **enters a loop** when both decks (in order) and the player starting the next round match an earlier state; number cards count as identical regardless of value.
 
 ## Examples
 
