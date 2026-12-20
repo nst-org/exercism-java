@@ -100,13 +100,13 @@ public class IsogramCheckerTest {
     @Test
     @DisplayName("same first and last characters")
     public void testSameFirstAndLast() {
-        assertThat(new IsogramChecker().isIsogram("angola")).isFalse();
+        assertThat(isogramChecker.isIsogram("angola")).isFalse();
     }
 
     @Disabled("Remove to run test")
     @Test
     @DisplayName("word with duplicated character and with two hyphens")
     public void testDuplicatedCharacterAndTwoHyphens() {
-        assertThat(new IsogramChecker().isIsogram("up-to-date")).isFalse();
+        assertThat(isogramChecker.isIsogram("up-to-date")).isFalse();
     }
 }
