@@ -30,7 +30,7 @@ As the `largeHand` function is only called for hands with a value larger than 20
 
 ## 4. Implement the decision logic for hand scores with less than 21 points.
 
-The `smallHand` function is only called if there are no Aces on the hand (`handScore` is less than 21).
+The `smallHand` function is only called if `handScore` is less than 21. A hand with an Ace can still end up here, for example an Ace and a five make 16.
 
 - Implement every condition using [logical operators][logical-operators] if necessary:
   - [If][if-statement] your cards sum up to 17 or higher you should always _stand_.
