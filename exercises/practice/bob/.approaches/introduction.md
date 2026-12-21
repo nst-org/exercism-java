@@ -4,6 +4,22 @@ In this exercise, we’re working on a program to determine Bob’s responses ba
 Bob responds differently depending on whether a message is a question, a shout, both, or silence.
 Various approaches can be used to implement this logic efficiently and cleanly, ensuring the code remains readable and easy to maintain.
 
+## Quick reference for beginners
+
+Every approach below gives the same five answers.
+Check the rows from top to bottom: the first row that matches decides Bob's reply.
+
+| Order | The (trimmed) message is...                             | Example input                | Bob replies                           |
+| ----- | ------------------------------------------------------- | ---------------------------- | ------------------------------------- |
+| 1     | empty (nothing, or only whitespace)                     | `"   "`                      | `"Fine. Be that way!"`                |
+| 2     | shouted (has letters, all upper case) and ends with `?` | `"WHAT'S GOING ON?"`         | `"Calm down, I know what I'm doing!"` |
+| 3     | shouted, but not a question                             | `"WATCH OUT!"`               | `"Whoa, chill out!"`                  |
+| 4     | a question, but not shouted                             | `"Does this work?"`          | `"Sure."`                             |
+| 5     | anything else                                           | `"Tom-ay-to, tom-aaaah-to."` | `"Whatever."`                         |
+
+The order matters: a shouted question must be checked before a plain shout or a plain question, or it would get the wrong reply.
+A message with no letters, such as `"1, 2, 3"`, is never a shout.
+
 ## General guidance
 
 When implementing your solution, consider the following tips to keep your code optimized and idiomatic:
